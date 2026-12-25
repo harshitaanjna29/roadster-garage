@@ -6,9 +6,10 @@ A 3D motorcycle customizer and riding game that runs in the browser. Build a bik
 
 ## What it does
 
-- Change paint, tank colour, finish, rims, seat colour and number plate text
-- Swap the handlebar, seat, exhaust, wheels and tyres
-- Add or remove 11 bolt-on parts
+- Change paint, tank design, finish, rims, seat colour and number plate text
+- Swap the tank, headlamp, handlebar, seat, exhaust, wheels and tyres
+- Add or remove 11 kinds of bolt-on part, each in two or three styles
+- Start from five ready builds: Street, Tourer, Café, Scrambler and Bobber
 - Tap a part to see what it does, or take the whole bike apart
 - Ride by day or night, with parts that change speed, steering, range and toughness
 
@@ -26,6 +27,6 @@ Open `index.html` in a browser. There is nothing to install or build. You need a
 
 ## Built with
 
-Plain HTML, CSS and JavaScript, with [Three.js](https://threejs.org) r128. Every 3D model is generated in code, so there are no model files.
+Plain HTML, CSS and JavaScript, with [Three.js](https://threejs.org) r170. Every 3D model and surface texture is generated in code, so there are no model or image files to load. The page lowers its graphics quality by itself on slower devices.
 
 The motorcycle is an original design and is not affiliated with any brand. Speeds and other figures are game stats.
